@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="0" y1="48" x2="0" y2="976">
+      <stop offset="0" stop-color="#16212C"/>
+      <stop offset="1" stop-color="#2F4C61"/>
+    </linearGradient>
+  </defs>
+
+  <!-- folded-corner tender document base -->
+  <rect x="48" y="48" width="928" height="928" rx="150" fill="url(#bg)"/>
+  <path d="M820 48 L976 48 L976 206 Z" fill="#5C7C93"/>
+  <path d="M820 48 L976 206 L820 206 Z" fill="#8FB0C6"/>
+
+  <!-- ground line -->
+  <rect x="196" y="872" width="632" height="20" rx="10" fill="#F2C14E"/>
+
+  <!-- white IC chip (pins first, body over them) -->
+  <g fill="#FFFFFF">
+    <rect x="368" y="254" width="28" height="46" rx="8"/>
+    <rect x="424" y="254" width="28" height="46" rx="8"/>
+    <rect x="480" y="254" width="28" height="46" rx="8"/>
+    <rect x="536" y="254" width="28" height="46" rx="8"/>
+    <rect x="592" y="254" width="28" height="46" rx="8"/>
+    <rect x="368" y="620" width="28" height="46" rx="8"/>
+    <rect x="424" y="620" width="28" height="46" rx="8"/>
+    <rect x="480" y="620" width="28" height="46" rx="8"/>
+    <rect x="536" y="620" width="28" height="46" rx="8"/>
+    <rect x="592" y="620" width="28" height="46" rx="8"/>
+    <rect x="294" y="368" width="46" height="28" rx="8"/>
+    <rect x="294" y="424" width="46" height="28" rx="8"/>
+    <rect x="294" y="480" width="46" height="28" rx="8"/>
+    <rect x="294" y="536" width="46" height="28" rx="8"/>
+    <rect x="294" y="592" width="46" height="28" rx="8"/>
+    <rect x="660" y="368" width="46" height="28" rx="8"/>
+    <rect x="660" y="424" width="46" height="28" rx="8"/>
+    <rect x="660" y="480" width="46" height="28" rx="8"/>
+    <rect x="660" y="536" width="46" height="28" rx="8"/>
+    <rect x="660" y="592" width="46" height="28" rx="8"/>
+    <rect x="340" y="300" width="320" height="320" rx="24"/>
+  </g>
+
+  <!-- golden die + traces + core -->
+  <rect x="430" y="390" width="140" height="140" rx="16" fill="#F2C14E"/>
+  <rect x="472" y="432" width="56" height="56" rx="8" fill="#FFFFFF"/>
+  <g stroke="#F2C14E" stroke-width="14">
+    <line x1="500" y1="390" x2="500" y2="312"/>
+    <line x1="500" y1="530" x2="500" y2="608"/>
+    <line x1="430" y1="460" x2="352" y2="460"/>
+    <line x1="570" y1="460" x2="648" y2="460"/>
+  </g>
+
+  <!-- golden five-pointed star (domestic / self-controllable) -->
+  <polygon points="800.0,260.0 820.0,312.5 876.1,315.3 832.3,350.5 847.0,404.7 800.0,374.0 753.0,404.7 767.7,350.5 723.9,315.3 780.0,312.5" fill="#F2C14E"/>
+</svg>
